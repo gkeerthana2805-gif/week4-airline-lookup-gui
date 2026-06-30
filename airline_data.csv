@@ -1,0 +1,6 @@
+Passenger_ID,Passenger_Name,Age,Gender,Flight_No,Source,Destination,Month,Year,Ticket_Price
+P101,Rahul,25,Male,AI201,Delhi,Mumbai,January,2025,5200
+P102,Priya,30,Female,AI305,Hyderabad,Bangalore,January,2025,6100
+P103,John,40,Male,AI450,Chennai,Delhi,February,2025,7800
+P104,Sneha,28,Female,AI101,Kolkata,Mumbai,March,2025,5600
+P105,Ravi,35,Male,AI501,Bangalore,Goa,March,2025,4900
